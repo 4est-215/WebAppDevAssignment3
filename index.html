@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bohemian Station DJ</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo"><img src="station_logo.webp" width="50" height="auto" onclick="location.reload()"> Bohemian Station</div>
+      <!-- <form> -->
+        <!-- <div class="search-bar"> -->
+        <div class="dropdown-container">
+          <!-- <input type="text" placeholder="Find Song or Playlist..." required /> -->
+          <div class="dropdown">
+            <input type="text" id="searchInput" placeholder="Search playlist or song..." />
+            <div id="dropdownList" class="dropdown-list"></div>
+          </div>
+          <!-- <button class="searchButton" id="#addBtn" onclick="alert('Dont use this button')">Search</button> -->
+        </div>
+      <!-- </form> -->
+    <nav class="nav-menu">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Producer</a></li>
+        <li><a href="#">Manager</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main class="main-content">
+    <!-- Playlist Viewer -->
+    <section class="playlist-viewer">
+      <h1 class="welcome">Welcome DJ Name</h1>
+      <h2 id="playlistTitleHeader"></h2>
+      <div class="songs-scroll">
+        <ul id="songul">
+        </ul>
+        <ul>
+          <li><button class="songButton" id="addSongBtn">Add Song</button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Calendar -->
+    <section class="calendar">
+      <h2>Scheduler</h2>
+      <div class="calendar-content">
+        <div>
+        <h2>This Week's Schedule</h2>
+        <div class="week">
+        <div class="day">
+            <div class="label">Sunday</div>
+            <div class="content" id="SundayContainer">
+              <!-- <div>Playlist 1</div> -->
+            </div>
+            <button class="button" data-day="Sunday">Add Playlist</button>
+        </div>
+        <div class="day">
+            <div class="label">Monday</div>
+            <div class="content" id="MondayContainer">
+              <!-- Dynamically add playlists here -->
+            </div>
+            <button class="button" data-day="Monday">Add Playlist</button>
+        </div>
+        <div class="day">
+            <div class="label">Tuesday</div>
+            <div class="content" id="TuesdayContainer">
+              <!-- Dynamically add playlists here -->
+            </div>
+            <button class="button" data-day="Tuesday">Add Playlist</button>
+        </div>
+        <div class="day">
+            <div class="label">Wednesday</div>
+            <div class="content" id="WednesdayContainer">
+              <!-- Dynamically add playlists here -->
+            </div>
+            <button class="button" data-day="Wednesday">Add Playlist</button>
+        </div>
+        <div class="day">
+            <div class="label">Thursday</div>
+            <div class="content" id="ThursdayContainer">
+              <!-- Dynamically add playlists here -->
+            </div>
+            <button class="button" data-day="Thursday">Add Playlist</button>
+        </div>
+        <div class="day">
+            <div class="label">Friday</div>
+            <div class="content" id="FridayContainer">
+              <!-- Dynamically add playlists here -->
+            </div>
+            <button class="button" data-day="Friday">Add Playlist</button>
+        </div>
+        <div class="day">
+            <div class="label">Saturday</div>
+            <div class="content" id="SaturdayContainer">
+              <!-- Dynamically add playlists here -->
+            </div>
+            <button class="button" data-day="Saturday">Add Playlist</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+
+<!-- Add playlist dialog box -->
+<dialog id="playlistDialog">
+  <form method="dialog">
+    <p id="dialogTitle">Schedule Playlist</p>
+
+    <label for="playlistSelect">Choose a playlist:</label>
+    <!-- dynamically populated options -->
+    <select id="playlistSelect" required>
+      <option value="">--Select--</option>
+      <!-- <option value="Playlist 1">Playlist 1</option>
+      <option value="Playlist 2">Playlist 2</option>
+      <option value="Playlist 3">Playlist 3</option> -->
+    </select>
+
+    <label for="startTime">Start time:</label>
+    <input type="time" id="startTime" required>
+
+    <menu>
+      <button id="cancelBtn">Cancel</button>
+      <button type="submit">Add</button>
+    </menu>
+  </form>
+</dialog>
+
+<!-- Add Song Dialog Box -->
+<dialog id="addSongDialog">
+  <form method="dialog">
+    <p id="dialogTitle">Add Song</p>
+
+    <label for="songSelect">Choose a song:</label>
+    <select id="songSelect" required>
+      <option value="">--Select--</option>
+      <!-- <option value="Song 1">Song 1</option>
+      <option value="Song 2">Song 2</option>
+      <option value="Song 3">Song 3</option> -->
+    </select>  
+    
+    <menu>
+      <button id="songCancelBtn">Cancel</button>
+      <button type="submit">Add</button>
+    </menu>
+  </form>
+</dialog>

@@ -1,0 +1,276 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Header Styling */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222;
+    color: white;
+    padding: 10px 20px;
+    height: 60px;
+}
+
+.logo {
+    font-size: 1.5rem;
+}
+
+.search-bar input {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    width: 800px;
+    padding: 8px;
+    border-radius: 4px;
+    border: none;
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main Content Layout */
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    height: calc(100vh - 60px); /* subtract header height */
+}
+
+/* Playlist Viewer */
+.playlist-viewer {
+    width: 34%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.playlist-viewer h2 {
+    margin-bottom: 10px;
+}
+
+.songs-scroll {
+    max-height: 95%;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #fafafa;
+}
+
+.songs-scroll ul {
+    list-style-type: none;
+}
+
+.songs-scroll li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Calendar Section */
+.calendar {
+    width: 65%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.calendar-content {
+    height: 90%;
+    display: flex;
+    justify-content: left;
+    /* align-items: center; */
+    border: 2px dashed #ccc;
+    background-color: #fdfdfd;
+    color: #888;
+}
+
+
+.week {
+    height: 90%;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    padding-left: 10px;
+}
+
+.day {
+    background: #e0f0ff;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.label {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.content {
+    font-size: 0.9em;
+    color: #333;
+}
+
+.button {
+    background-color: #1e90ff;
+    color: white;                                        
+    padding: 10px 20px;                         
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    /* font-weight: bold; */
+    cursor: pointer; /* Pointer on hover */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-top: 5px;
+}
+
+.button:hover {
+    background-color: #0f75d3; /* Darker on hover */
+    transform: translateY(-2px); /* Slight movement on hover */
+}
+
+.button:active {
+    background-color: #0a5ca8; /* Gets darker when clicked */
+    transform: translateY(0); /* Reset lift */
+}
+
+
+.songButton {
+    background-color: #1e90ff;
+    color: white;                                        
+    padding: 10px 20px;                         
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    /* font-weight: bold; */
+    cursor: pointer; /* Pointer on hover */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-top: 5px;
+}
+
+.songButton:hover {
+    background-color: #0f75d3; /* Darker on hover */
+    transform: translateY(-2px); /* Slight movement on hover */
+}
+
+.songButton:active {
+    background-color: #0a5ca8; /* Gets darker when clicked */
+    transform: translateY(0); /* Reset lift */
+}
+
+
+.searchButton {
+    background-color: #1e90ff;
+    color: white;                                        
+    padding: 10px 20px;                         
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    /* font-weight: bold; */
+    cursor: pointer; /* Pointer on hover */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-top: 5px;
+}
+
+.searchButton:hover {
+    background-color: #0f75d3; /* Darker on hover */
+    transform: translateY(-2px); /* Slight movement on hover */
+}
+
+.searchButton:active {
+    background-color: #0a5ca8; /* Gets darker when clicked */
+    transform: translateY(0); /* Reset lift */
+}
+
+
+h1.welcome {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 24px;
+    color: #fff;
+    background: linear-gradient(135deg, #1e90ff, #ff69b4);
+    padding: 20px 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 20px;
+
+    max-width: 600px;
+}
+
+
+
+
+
+
+
+/* ---------------------------------------------------------------
+search bar stuff */
+
+.dropdown {
+    position: relative;
+    width: 600px;
+    /* flex: 1; */
+}
+
+#searchInput {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.dropdown-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: 150px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    background: white;
+    display: none;
+    z-index: 1000;
+}
+
+.dropdown-list div {
+    color: black;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.dropdown-list div:hover {
+    background-color: #f0f0f0;
+}
+
+#addBtn {
+    padding: 8px 12px;
+    height: 100%; /* optional: match input height */
+}
+
+.dropdown-container {
+    display: flex;
+    align-items: flex-start; /* or center if you want vertical alignment */
+    gap: 8px; /* spacing between input and button */
+}
